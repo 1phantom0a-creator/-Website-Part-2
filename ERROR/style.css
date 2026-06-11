@@ -1,0 +1,90 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Navbar */
+.topnav {
+    overflow: hidden;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+}
+
+.topnav a {
+    color: #f2f2f2;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.topnav a:hover {
+    background-color: #575757;
+    color: #1affa3;
+}
+
+.topnav a.active {
+    background-color: #1affa3;
+    color: black;
+}
+
+/* Section styling */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+.section-dark {
+    background: #333;
+    color: #fff;
+}
+
+/* Parallax image section */
+.pimg3 {
+    background: url("fbg.jpg") no-repeat center center/cover;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ptext .border {
+    color: white;
+    font-size: 22px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+/* Images inside content */
+p img {
+    border-radius: 10px;
+}
+
+/* Footer */
+footer,
+.section.section-dark:last-child {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    background-color: #111;
+    color: #ddd;
+    bottom: 0;
+}
+
+/* Slider */
+.mySlides {
+    display: none;
+    width: 100%;
+    object-fit: cover;
+}
